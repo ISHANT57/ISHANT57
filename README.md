@@ -3,10 +3,9 @@
 <h1>Ishant Bhoyar</h1>
 <h3>Full-stack developer building applied-AI and offline-first software</h3>
 
-<a href="https://linkedin.com/in/ishant-bhoyar-555413214"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://linkedin.com/in/ishant-bhoyar-555413214"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/Ishant_57/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-<a href="https://github.com/ISHANT57?tab=repositories"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-<a href="https://ishant-portfolio-sxef.onrender.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel" alt="Portfolio" /></a>
+<a href="https://ishant-portfolio-sxef.onrender.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=render&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:ishantbhoyar59@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
@@ -15,86 +14,106 @@
 
 I like taking a problem from idea to a working product, from the database and API to the interface people actually use. Most of my work sits in three areas: applied AI (retrieval-augmented generation and agents), software that keeps working without a network, and tools that make a daily job easier.
 
-I study Computer Science at Sitare University (with SRMU), Lucknow, on a full scholarship, and graduate in May 2027. Since June 2026 I have been a Software Developer Intern at [GoQii](https://goqii.com/in-en), where I build real-time clinical transcription (SOAP notes and prescriptions) and a multi-tenant hospital platform.
+- **Now:** Software Developer Intern at [GoQii](https://goqii.com/in-en) (since June 2026), building real-time clinical transcription (SOAP notes and prescriptions) and a multi-tenant hospital platform.
+- **Studying:** Computer Science at Sitare University (with SRMU), Lucknow, on a full scholarship. Graduating May 2027.
+- **Interested in:** RAG and agent systems, offline-first apps, and developer tooling.
 
-## Projects
+## Featured
+
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <a href="https://www.alarsio.com"><img src="assets/alarsio.png" alt="Alarsio" /></a>
+    </td>
+    <td width="60%" valign="top">
+      <b><a href="https://github.com/alarsio-labs/alarsio-web">Alarsio</a></b> · <a href="https://www.alarsio.com">Live</a>
+      <br/>Operations platform for small Indian contractors. Site supervisors record work with no internet and it syncs later. I built identity and access, workforce and the deployment, in a team of four.
+      <br/><sub>TypeScript · Expo · Next.js · Supabase</sub>
+    </td>
+  </tr>
+</table>
+
+## Applied AI
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.alarsio.com"><img src="assets/alarsio.png" alt="Alarsio" /></a>
-      <br/><b><a href="https://github.com/alarsio-labs/alarsio-web">Alarsio</a></b> · <a href="https://www.alarsio.com">Live</a>
-      <br/>Operations platform for small Indian contractors. Site supervisors record work with no internet and it syncs later. I built identity and access, workforce and the deployment, in a team of four.
-      <br/><sub>TypeScript · Expo · Next.js · Supabase</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://goqii-transcriber-web.vercel.app/"><img src="assets/goqii.png" alt="Goqii Transcriber" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/Goqii-Transcriber-">Goqii Transcriber</a></b> · <a href="https://goqii-transcriber-web.vercel.app/">Live</a>
-      <br/>Real-time transcription of clinical consultations that produces SOAP notes, prescriptions and a visit summary for the doctor.
-      <br/><sub>TypeScript · React · Node.js · AI</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://gitabot-hl2n.onrender.com/"><img src="assets/gitabot.png" alt="GitaBot" /></a>
       <br/><b><a href="https://github.com/ISHANT57/Gitabot_NYD_2026">GitaBot</a></b> · <a href="https://gitabot-hl2n.onrender.com/">Live</a>
-      <br/>Question answering over Hindu scriptures, using semantic search and retrieval-augmented generation. Handles many queries at once.
-      <br/><sub>Python · Mistral · Qdrant · Flask</sub>
+      <br/>Question answering over the Bhagavad Gita, Ramayana and Mahabharata, using semantic search and retrieval-augmented generation. Shows the matching source passages next to each answer.
+      <br/><sub>Python · Flask · FAISS · Mistral embeddings · Groq / Gemini</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ISHANT57/CareNexus"><img src="assets/carenexus.png" alt="CareNexus" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/CareNexus">CareNexus</a></b> · <a href="https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/">Live</a>
-      <br/>Multi-tenant platform for hospitals and clinics: appointments, patients, staff and analytics dashboards for each tenant.
-      <br/><sub>React · Node.js · PostgreSQL</sub>
+      <a href="https://github.com/ISHANT57/agentic-rag-pdf-chatbot"><img src="assets/agentic-rag.png" alt="Agentic RAG PDF chatbot benchmark" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/agentic-rag-pdf-chatbot">Agentic RAG PDF Chatbot</a></b>
+      <br/>Chat with any PDF and get cited answers, using local open-weight models on a free Colab T4. Comes with a benchmark of the pipeline.
+      <br/><sub>Python · LangGraph · Ollama · FAISS · Gradio</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://campus-brain-inky.vercel.app/sitare"><img src="assets/campusbrain.png" alt="CampusBrain" /></a>
       <br/><b><a href="https://github.com/ISHANT57/CampusBrain">CampusBrain</a></b> · <a href="https://campus-brain-inky.vercel.app/sitare">Live</a>
-      <br/>Answers questions about a university, grounded in its own documents, and cites the source for every answer.
-      <br/><sub>React · Node.js · RAG · Tailwind CSS</sub>
+      <br/>Multi-tenant RAG platform. An institution uploads its documents and gets answers grounded in them, with a cited source for every answer.
+      <br/><sub>FastAPI · React · Qdrant · Gemini · hybrid search</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://campus-agent-six.vercel.app/"><img src="assets/campusagent.png" alt="CampusAgent" /></a>
       <br/><b><a href="https://github.com/ISHANT57/CampusAgent">CampusAgent</a></b> · <a href="https://campus-agent-six.vercel.app/">Live</a>
-      <br/>An agent that takes a goal, searches campus information with RAG and semantic search, and shows each step with cited sources.
-      <br/><sub>Python · Flask · RAG · Vector DB</sub>
+      <br/>Tool-calling agent for campus questions. It picks its tools, uses CampusBrain as its knowledge service, cites sources and streams its reasoning live.
+      <br/><sub>FastAPI · React · LLM tool calling · SSE</sub>
     </td>
   </tr>
+</table>
+
+## Health tech
+
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <b>Contest Arena</b> · private repository
-      <br/>Self-hosted DSA contest platform in the style of Codeforces. Submissions run in isolated Docker sandboxes against hidden tests, with a live leaderboard and 42 graph problems.
-      <br/><sub>Go · PostgreSQL · React · Docker</sub>
+    <td width="33%" valign="top">
+      <a href="https://goqii-transcriber-web.vercel.app/"><img src="assets/goqii.png" alt="Goqii Transcriber" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/Goqii-Transcriber-">Goqii Transcriber</a></b> · <a href="https://goqii-transcriber-web.vercel.app/">Live</a>
+      <br/>Real-time transcription of clinical consultations that produces SOAP notes, prescriptions and a visit summary for the doctor.
+      <br/><sub>TypeScript · React · Node.js · AI</sub>
     </td>
-    <td width="50%" valign="top">
-      <img src="assets/cps.png" alt="CPS Mock Exam" />
-      <br/><b>CPS Mock Exam</b> · private repository
-      <br/>Practice exam platform for the CPS course (Git, Docker, shell, testing and CI). Besides questions it has hands-on labs that run real Git and Docker commands and check the result.
-      <br/><sub>Python · JavaScript · Git · Docker</sub>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ISHANT57/CareNexus"><img src="assets/carenexus.png" alt="CareNexus" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/CareNexus">CareNexus</a></b> · <a href="https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/">Live</a>
+      <br/>Multi-tenant platform for hospitals and clinics: appointments, patients, staff and analytics dashboards for each tenant.
+      <br/><sub>React · Node.js · PostgreSQL</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://health-triage-ai--ishantbhoyar59.replit.app"><img src="assets/medai.png" alt="MedAI" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/MedAI">MedAI</a></b> · <a href="https://health-triage-ai--ishantbhoyar59.replit.app">Live</a>
+      <br/>Triage assistant that turns free-text symptoms into a SOAP note and a referral decision, and checks prescriptions for safety issues.
+      <br/><sub>React · Express · PostgreSQL · Gemini</sub>
     </td>
   </tr>
+</table>
+
+## Tools for students and developers
+
+<table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://leetcode-tracking-system-phi.vercel.app/"><img src="assets/leetcode.png" alt="LeetCode Progress Tracker" /></a>
       <br/><b><a href="https://github.com/ISHANT57/LEETCODE-TRACKER">LeetCode Progress Tracker</a></b> · <a href="https://leetcode-tracking-system-phi.vercel.app/">Live</a>
-      <br/>Tracks the practice of 100+ students with leaderboards, streaks and heatmaps, using GraphQL.
-      <br/><sub>React · Node.js · PostgreSQL · GraphQL</sub>
+      <br/>Tracks a student cohort's LeetCode practice with a daily sync, leaderboards, topic scores and problem recommendations.
+      <br/><sub>React · TypeScript · Express · PostgreSQL</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://sitare-github-tracking-system.onrender.com"><img src="assets/gittracker.png" alt="GitHub Activity Tracker" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/Git-Tracker-">GitHub Activity Tracker</a></b> · <a href="https://sitare-github-tracking-system.onrender.com">Live</a>
+      <a href="https://sitare-github-tracking-system.onrender.com/"><img src="assets/gittracker.png" alt="GitHub Activity Tracker" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/sitare-github-tracker">GitHub Activity Tracker</a></b> · <a href="https://sitare-github-tracking-system.onrender.com/">Live</a>
       <br/>Dashboard of student GitHub activity (commits, streaks, most improved) built on the GitHub REST API, with a scheduled sync.
       <br/><sub>React · TypeScript · GitHub API · Chart.js</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://zara-interpreter-ide-zbaf.onrender.com/"><img src="assets/zara.png" alt="ZARA Web IDE" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/Zara-Interpreter-IDE">ZARA Web IDE</a></b> · <a href="https://zara-interpreter-ide-zbaf.onrender.com/">Live</a>
-      <br/>Browser IDE for the ZARA scripting language, with syntax highlighting and live execution in an output console.
-      <br/><sub>TypeScript · React · Vite</sub>
+      <img src="assets/cps.png" alt="CPS Mock Exam" />
+      <br/><b>CPS Mock Exam</b> · private repository
+      <br/>Practice exam platform for the CPS course (Git, Docker, shell, testing and CI). Besides questions it has hands-on labs that run real Git and Docker commands and check the result.
+      <br/><sub>Python · JavaScript · Git · Docker</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://aqi-website-analysis-1.onrender.com/"><img src="assets/aqi.png" alt="AQI Analysis Platform" /></a>
@@ -103,20 +122,46 @@ I study Computer Science at Sitare University (with SRMU), Lucknow, on a full sc
       <br/><sub>Python · Flask · Pandas · Chart.js</sub>
     </td>
   </tr>
+</table>
+
+## Systems and languages
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://ishant57.github.io/learning-projects/"><img src="assets/learning.png" alt="Learning Projects" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/learning-projects">Learning Projects</a></b> · <a href="https://ishant57.github.io/learning-projects/">Live</a>
-      <br/>Small projects I build to learn new tools: an inactivity alarm for Windows, an encrypted password manager (Chrome extension), and interactive 3D laptop and phone teardowns.
-      <br/><sub>Python · TypeScript · Three.js</sub>
+      <b><a href="https://github.com/ISHANT57/kubernetes-workload-analyzer">Kubernetes Workload Analyzer</a></b>
+      <br/>Read-only analyzer that turns Prometheus and kube-state-metrics data into evidence-based findings: crash loops, OOM kills and over-provisioned workloads.
+      <br/><sub>Go · React · Prometheus · Kubernetes</sub>
     </td>
-    <td width="50%" valign="middle" align="center">
-      <b>More work</b>
-      <br/>Everything else is in my <a href="https://github.com/ISHANT57?tab=repositories">repositories</a>
-      <br/>and on my <a href="https://ishant-portfolio-sxef.onrender.com">portfolio</a>.
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ISHANT57/shipyard">Shipyard</a></b>
+      <br/>Local-first automation platform. It detects a repository's project type and runs lint, test, security and build stages in isolated containers, then reports whether it passed and why.
+      <br/><sub>Go · Docker</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ISHANT57/ZARA-Interpreter-Engine">ZARA Interpreter</a></b> · <a href="https://github.com/ISHANT57/Zara-Interpreter-IDE">Web IDE</a> · <a href="https://zara-interpreter-ide-zbaf.onrender.com/">Live</a>
+      <br/>Tree-walking interpreter for ZARA, a small scripting language (tokenizer, recursive-descent parser, AST), plus a browser IDE that runs it.
+      <br/><sub>Java · Spring Boot · React · TypeScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>Contest Arena</b> · private repository
+      <br/>Self-hosted DSA contest platform in the style of Codeforces. Submissions run in isolated Docker sandboxes against hidden tests, with a live leaderboard and 42 graph problems.
+      <br/><sub>Go · PostgreSQL · React · Docker</sub>
     </td>
   </tr>
 </table>
+
+## Learning and practice
+
+- [**p21**](https://github.com/ISHANT57/p21): land-use classification of EuroSAT satellite images with few labels, comparing a CNN trained from scratch, a pretrained CNN and a ViT.
+- [**learning-projects**](https://github.com/ISHANT57/learning-projects) ([live](https://ishant57.github.io/learning-projects/)): small projects for learning new tools, such as an inactivity alarm, an encrypted password manager extension and 3D device teardowns.
+- [**NeetCodeSubmissions**](https://github.com/ISHANT57/NeetCodeSubmissions) and [**CodewithMik-solutions-**](https://github.com/ISHANT57/CodewithMik-solutions-): DSA practice in Python.
+- [**Machine-Learning-**](https://github.com/ISHANT57/Machine-Learning-): notebooks from a machine-learning course playlist.
+- [**myers-diff-algorithm**](https://github.com/ISHANT57/myers-diff-algorithm): an implementation of the Myers diff algorithm.
+
+Everything else is in my [repositories](https://github.com/ISHANT57?tab=repositories) and on my [portfolio](https://ishant-portfolio-sxef.onrender.com).
 
 ## Skills
 
@@ -127,15 +172,15 @@ I study Computer Science at Sitare University (with SRMU), Lucknow, on a full sc
   </tr>
   <tr>
     <td><b>Web &amp; mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flask,graphql,tailwind,vite&perline=8" alt="React, Next.js, Node.js, Express, Flask, GraphQL, Tailwind CSS, Vite" /><br/><sub>Also: React Native (Expo)</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,graphql,tailwind,vite&perline=9" alt="React, Next.js, Node.js, Express, FastAPI, Flask, GraphQL, Tailwind CSS, Vite" /><br/><sub>Also: React Native (Expo)</sub></td>
   </tr>
   <tr>
     <td><b>Data &amp; AI</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&perline=5" alt="PostgreSQL, MySQL, MongoDB, Redis, Supabase" /><br/><sub>Also: Qdrant, RAG with Mistral and Gemini, agents, semantic search</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&perline=5" alt="PostgreSQL, MySQL, MongoDB, Redis, Supabase" /><br/><sub>Also: Qdrant, FAISS, RAG with Mistral and Gemini, LangGraph, Ollama, agents, semantic search</sub></td>
   </tr>
   <tr>
     <td><b>Tooling</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel&perline=5" alt="Git, GitHub, GitHub Actions, Docker, Vercel" /><br/><sub>Also: Render, pnpm, Turborepo</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,prometheus,vercel&perline=7" alt="Git, GitHub, GitHub Actions, Docker, Kubernetes, Prometheus, Vercel" /><br/><sub>Also: Render, pnpm, Turborepo</sub></td>
   </tr>
 </table>
 
@@ -148,11 +193,7 @@ I study Computer Science at Sitare University (with SRMU), Lucknow, on a full sc
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ISHANT57&theme=default" alt="GitHub activity summary" width="700" />
 </picture>
 
-</div>
-
-## Contributions
-
-<div align="center">
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./images/github-contribution-grid-snake-dark.svg" />
