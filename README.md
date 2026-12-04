@@ -155,7 +155,7 @@ I like taking a problem from idea to a working product, from the database and AP
 
 ## Learning and practice
 
-- [**p21**](https://github.com/ISHANT57/p21): land-use classification of EuroSAT satellite images with few labels, comparing a CNN trained from scratch, a pretrained CNN and a ViT.
+- [**eurosat-label-efficiency**](https://github.com/ISHANT57/eurosat-label-efficiency): land-use classification of EuroSAT satellite images with few labels, comparing a CNN trained from scratch, a pretrained CNN and a ViT.
 - [**learning-projects**](https://github.com/ISHANT57/learning-projects) ([live](https://ishant57.github.io/learning-projects/)): small projects for learning new tools, such as an inactivity alarm, an encrypted password manager extension and 3D device teardowns.
 - [**NeetCodeSubmissions**](https://github.com/ISHANT57/NeetCodeSubmissions) and [**CodewithMik-solutions-**](https://github.com/ISHANT57/CodewithMik-solutions-): DSA practice in Python.
 - [**Machine-Learning-**](https://github.com/ISHANT57/Machine-Learning-): notebooks from a machine-learning course playlist.
