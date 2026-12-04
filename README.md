@@ -8,6 +8,9 @@
 <a href="https://ishant-portfolio-sxef.onrender.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=render&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:ishantbhoyar59@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=ISHANT57&color=00d9ff&style=flat-square&label=Profile+Views" alt="Profile views" />
+
 </div>
 
 ## About
