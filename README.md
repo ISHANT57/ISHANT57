@@ -5,6 +5,8 @@
 
 <a href="https://linkedin.com/in/ishant-bhoyar-555413214"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/Ishant_57/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://www.geeksforgeeks.org/profile/ishantbhoyar59"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+<a href="https://ishant-portfolio-sxef.onrender.com/Ishant_Bhoyar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1F3864?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
 <a href="https://ishant-portfolio-sxef.onrender.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=render&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:ishantbhoyar59@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -17,8 +19,9 @@
 
 I like taking a problem from idea to a working product, from the database and API to the interface people actually use. Most of my work sits in three areas: applied AI (retrieval-augmented generation and agents), software that keeps working without a network, and tools that make a daily job easier.
 
-- **Now:** Software Developer Intern at [GoQii](https://goqii.com/in-en) (since June 2026), building real-time clinical transcription (SOAP notes and prescriptions) and a multi-tenant hospital platform.
+- **Now:** Software Developer Intern at [GoQii](https://goqii.com/in-en) (since June 2026), building a multi-tenant real-time messaging platform, clinical consultation transcription (SOAP notes and prescriptions) and a hospital patient platform.
 - **Studying:** Computer Science at Sitare University (with SRMU), Lucknow, on a full scholarship. Graduating May 2027.
+- **Problem solving:** 365 solved on LeetCode and 125 on GeeksforGeeks.
 - **Interested in:** RAG and agent systems, offline-first apps, and developer tooling.
 
 ## Featured
@@ -30,7 +33,7 @@ I like taking a problem from idea to a working product, from the database and AP
     </td>
     <td width="60%" valign="top">
       <b><a href="https://github.com/alarsio-labs/alarsio-web">Alarsio</a></b> · <a href="https://www.alarsio.com">Live</a>
-      <br/>Operations platform for small Indian contractors. Site supervisors record work with no internet and it syncs later. I built identity and access, workforce and the deployment, in a team of four.
+      <br/>Operations platform for small Indian contractors. Site supervisors record work with no internet and it syncs later. I built identity and access, workforce and the deployment, and co-own wage summaries, in a team of four. In daily use since November 2026 by two construction businesses.
       <br/><sub>TypeScript · Expo · Next.js · Supabase</sub>
     </td>
   </tr>
@@ -41,8 +44,8 @@ I like taking a problem from idea to a working product, from the database and AP
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://gitabot-hl2n.onrender.com/"><img src="assets/gitabot.png" alt="GitaBot" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/Gitabot_NYD_2026">GitaBot</a></b> · <a href="https://gitabot-hl2n.onrender.com/">Live</a>
+      <a href="https://github.com/ISHANT57/Gitabot_NYD_2026"><img src="assets/gitabot.png" alt="GitaBot" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/Gitabot_NYD_2026">GitaBot</a></b>
       <br/>Question answering over the Bhagavad Gita, Ramayana and Mahabharata, using semantic search and retrieval-augmented generation. Shows the matching source passages next to each answer.
       <br/><sub>Python · Flask · FAISS · Mistral embeddings · Groq / Gemini</sub>
     </td>
@@ -76,7 +79,7 @@ I like taking a problem from idea to a working product, from the database and AP
     <td width="33%" valign="top">
       <a href="https://goqii-transcriber-web.vercel.app/"><img src="assets/goqii.png" alt="Goqii Transcriber" /></a>
       <br/><b><a href="https://github.com/ISHANT57/Goqii-Transcriber-">Goqii Transcriber</a></b> · <a href="https://goqii-transcriber-web.vercel.app/">Live</a>
-      <br/>Real-time transcription of clinical consultations that produces SOAP notes, prescriptions and a visit summary for the doctor.
+      <br/>Records a consultation with the patient's consent, transcribes it afterwards and drafts SOAP notes, prescriptions and a visit summary for the doctor to sign off.
       <br/><sub>TypeScript · React · Node.js · AI</sub>
     </td>
     <td width="33%" valign="top">
@@ -86,8 +89,8 @@ I like taking a problem from idea to a working product, from the database and AP
       <br/><sub>React · Node.js · PostgreSQL</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://health-triage-ai--ishantbhoyar59.replit.app"><img src="assets/medai.png" alt="MedAI" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/MedAI">MedAI</a></b> · <a href="https://health-triage-ai--ishantbhoyar59.replit.app">Live</a>
+      <a href="https://github.com/ISHANT57/MedAI"><img src="assets/medai.png" alt="MedAI" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/MedAI">MedAI</a></b>
       <br/>Triage assistant that turns free-text symptoms into a SOAP note and a referral decision, and checks prescriptions for safety issues.
       <br/><sub>React · Express · PostgreSQL · Gemini</sub>
     </td>
@@ -119,8 +122,8 @@ I like taking a problem from idea to a working product, from the database and AP
       <br/><sub>Python · JavaScript · Git · Docker</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://aqi-website-analysis-1.onrender.com/"><img src="assets/aqi.png" alt="AQI Analysis Platform" /></a>
-      <br/><b>AQI Analysis Platform</b> · <a href="https://aqi-website-analysis-1.onrender.com/">Live</a> · private repository
+      <img src="assets/aqi.png" alt="AQI Analysis Platform" />
+      <br/><b>AQI Analysis Platform</b> · private repository
       <br/>Real-time air-quality monitoring with historical trends, interactive maps and city-by-city comparison.
       <br/><sub>Python · Flask · Pandas · Chart.js</sub>
     </td>
