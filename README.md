@@ -6,8 +6,8 @@
 <a href="https://linkedin.com/in/ishant-bhoyar-555413214"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/Ishant_57/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 <a href="https://www.geeksforgeeks.org/profile/ishantbhoyar59"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
-<a href="https://ishant-portfolio-sxef.onrender.com/Ishant_Bhoyar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1F3864?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
-<a href="https://ishant-portfolio-sxef.onrender.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=render&logoColor=white" alt="Portfolio" /></a>
+<a href="https://ishantportfolio.vercel.app/Ishant_Bhoyar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1F3864?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+<a href="https://ishantportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:ishantbhoyar59@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
@@ -167,7 +167,7 @@ I like taking a problem from idea to a working product, from the database and AP
 - [**Machine-Learning-**](https://github.com/ISHANT57/Machine-Learning-): notebooks from a machine-learning course playlist.
 - [**myers-diff-algorithm**](https://github.com/ISHANT57/myers-diff-algorithm): an implementation of the Myers diff algorithm.
 
-Everything else is in my [repositories](https://github.com/ISHANT57?tab=repositories) and on my [portfolio](https://ishant-portfolio-sxef.onrender.com).
+Everything else is in my [repositories](https://github.com/ISHANT57?tab=repositories) and on my [portfolio](https://ishantportfolio.vercel.app).
 
 ## Skills
 
