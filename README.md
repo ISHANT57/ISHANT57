@@ -201,6 +201,10 @@ Everything else is in my [repositories](https://github.com/ISHANT57?tab=reposito
 
 <br/><br/>
 
+<a href="https://github-stats-extended.vercel.app/api?username=ISHANT57&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=tokyonight"><img src="https://github-stats-extended.vercel.app/api?username=ISHANT57&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=tokyonight" alt="GitHub Stats" /></a>
+
+<br/><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./images/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./images/github-contribution-grid-snake.svg" />
