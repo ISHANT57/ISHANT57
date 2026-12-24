@@ -33,7 +33,7 @@ I like taking a problem from idea to a working product, from the database and AP
     </td>
     <td width="60%" valign="top">
       <b><a href="https://github.com/alarsio-labs/alarsio-web">Alarsio</a></b> · <a href="https://www.alarsio.com">Live</a>
-      <br/>Operations platform for small Indian contractors. Site supervisors record work with no internet and it syncs later. I built identity and access, workforce and the deployment, and co-own wage summaries, in a team of four. In daily use since November 2026 by two construction businesses.
+      <br/>Operations platform for small Indian contractors. Site supervisors record work with no internet and it syncs later. In a team of four I owned identity and access and workforce, and co-owned wage summaries, until I left the team in December 2026 (59 merged pull requests). Piloted since November 2026 with two construction businesses.
       <br/><sub>TypeScript · Expo · Next.js · Supabase</sub>
     </td>
   </tr>
@@ -52,7 +52,7 @@ I like taking a problem from idea to a working product, from the database and AP
     <td width="50%" valign="top">
       <a href="https://github.com/ISHANT57/agentic-rag-pdf-chatbot"><img src="assets/agentic-rag.png" alt="Agentic RAG PDF chatbot benchmark" /></a>
       <br/><b><a href="https://github.com/ISHANT57/agentic-rag-pdf-chatbot">Agentic RAG PDF Chatbot</a></b>
-      <br/>Chat with any PDF and get cited answers, using local open-weight models on a free Colab T4. Comes with a benchmark of the pipeline.
+      <br/>Chat with any PDF and get cited answers, using local open-weight models on a free Colab T4. Comes with a benchmark: hybrid search with a re-ranker raised evidence recall@5 from 0.80 to 0.96, with 0.95 correctness on 36 questions. The agent mode only matched the simpler pipeline, at about 4x the latency, and the write-up says so.
       <br/><sub>Python · LangGraph · Ollama · FAISS · Gradio</sub>
     </td>
   </tr>
@@ -60,13 +60,13 @@ I like taking a problem from idea to a working product, from the database and AP
     <td width="50%" valign="top">
       <a href="https://campus-brain-inky.vercel.app/sitare"><img src="assets/campusbrain.png" alt="CampusBrain" /></a>
       <br/><b><a href="https://github.com/ISHANT57/CampusBrain">CampusBrain</a></b> · <a href="https://campus-brain-inky.vercel.app/sitare">Live</a>
-      <br/>Multi-tenant RAG platform. An institution uploads its documents and gets answers grounded in them, with a cited source for every answer.
+      <br/>Multi-tenant RAG platform. An institution uploads its documents and gets answers grounded in them, with a cited source for every answer. Each organisation has its own Qdrant collection, and search combines dense and keyword results with a re-ranker.
       <br/><sub>FastAPI · React · Qdrant · Gemini · hybrid search</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://campus-agent-six.vercel.app/"><img src="assets/campusagent.png" alt="CampusAgent" /></a>
       <br/><b><a href="https://github.com/ISHANT57/CampusAgent">CampusAgent</a></b> · <a href="https://campus-agent-six.vercel.app/">Live</a>
-      <br/>Tool-calling agent for campus questions. It picks its tools, uses CampusBrain as its knowledge service, cites sources and streams its reasoning live.
+      <br/>Tool-calling agent for campus questions. It picks its tools, uses CampusBrain as its knowledge service, cites sources and streams its reasoning live. It chose the right first tool in 12 of 12 evaluation goals I wrote.
       <br/><sub>FastAPI · React · LLM tool calling · SSE</sub>
     </td>
   </tr>
@@ -79,14 +79,14 @@ I like taking a problem from idea to a working product, from the database and AP
     <td width="33%" valign="top">
       <a href="https://goqii-transcriber-web.vercel.app/"><img src="assets/goqii.png" alt="Goqii Transcriber" /></a>
       <br/><b><a href="https://github.com/ISHANT57/Goqii-Transcriber-">Goqii Transcriber</a></b> · <a href="https://goqii-transcriber-web.vercel.app/">Live</a>
-      <br/>Records a consultation with the patient's consent, transcribes it afterwards and drafts SOAP notes, prescriptions and a visit summary for the doctor to sign off.
-      <br/><sub>TypeScript · React · Node.js · AI</sub>
+      <br/>Records a consultation with the patient's consent, transcribes it afterwards and drafts SOAP notes, prescriptions and a visit summary for the doctor to sign off. Jobs run on a durable PostgreSQL queue with retries and recovery of stuck jobs.
+      <br/><sub>TypeScript · React · Node.js · PostgreSQL · AI</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/ISHANT57/CareNexus"><img src="assets/carenexus.png" alt="CareNexus" /></a>
       <br/><b><a href="https://github.com/ISHANT57/CareNexus">CareNexus</a></b> · <a href="https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/">Live</a>
-      <br/>Multi-tenant platform for hospitals and clinics: appointments, patients, staff and analytics dashboards for each tenant.
-      <br/><sub>React · Node.js · PostgreSQL</sub>
+      <br/>Multi-tenant platform for hospitals and clinics: a tenant, area and clinic hierarchy (707 clinics imported), appointments, patients, staff and analytics dashboards, sync workers from PostgreSQL to MySQL with a dead-letter queue, and a nightly rule-based patient risk score.
+      <br/><sub>React · Node.js · PostgreSQL · MySQL</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/ISHANT57/MedAI"><img src="assets/medai.png" alt="MedAI" /></a>
@@ -104,7 +104,7 @@ I like taking a problem from idea to a working product, from the database and AP
     <td width="50%" valign="top">
       <a href="https://leetcode-tracking-system-phi.vercel.app/"><img src="assets/leetcode.png" alt="LeetCode Progress Tracker" /></a>
       <br/><b><a href="https://github.com/ISHANT57/LEETCODE-TRACKER">LeetCode Progress Tracker</a></b> · <a href="https://leetcode-tracking-system-phi.vercel.app/">Live</a>
-      <br/>Tracks a student cohort's LeetCode practice with a daily sync, leaderboards, topic scores and problem recommendations.
+      <br/>Tracks a student cohort's LeetCode practice with a daily sync, leaderboards, topic scores and problem recommendations. Dashboard load dropped from about 30 s to 1.5 s after replacing N+1 queries with bulk fetches.
       <br/><sub>React · TypeScript · Express · PostgreSQL</sub>
     </td>
     <td width="50%" valign="top">
@@ -136,7 +136,7 @@ I like taking a problem from idea to a working product, from the database and AP
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/ISHANT57/kubernetes-workload-analyzer">Kubernetes Workload Analyzer</a></b>
-      <br/>Read-only analyzer that turns Prometheus and kube-state-metrics data into evidence-based findings: crash loops, OOM kills and over-provisioned workloads.
+      <br/>Read-only analyzer that turns Prometheus and kube-state-metrics data into evidence-based findings: crash loops, OOM kills and over-provisioned workloads, ranked with confidence tiers. Built and tested on local kind clusters.
       <br/><sub>Go · React · Prometheus · Kubernetes</sub>
     </td>
     <td width="50%" valign="top">
