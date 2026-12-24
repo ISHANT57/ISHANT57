@@ -32,13 +32,13 @@ I like taking a problem from idea to a working product, from the database and AP
       <a href="https://www.alarsio.com"><img src="assets/cards/alarsio.jpg" alt="Alarsio" width="100%" /></a>
       <br/><b><a href="https://github.com/alarsio-labs/alarsio-web">Alarsio</a></b> · <a href="https://www.alarsio.com">Live</a>
       <br/>Offline-first operations app for small Indian contractors. I owned identity and workforce until Dec 2026 (59 PRs).
-      <br/><sub>TypeScript · Expo · Next.js · Supabase</sub>
+      <br/><i>TypeScript · Expo · Next.js · Supabase</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://campus-brain-inky.vercel.app/sitare"><img src="assets/cards/campusbrain.jpg" alt="CampusBrain" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/CampusBrain">CampusBrain</a></b> · <a href="https://campus-brain-inky.vercel.app/sitare">Live</a>
       <br/>Multi-tenant RAG platform: upload your documents, get cited answers from a per-organisation Qdrant collection.
-      <br/><sub>FastAPI · React · Qdrant · Gemini · hybrid search</sub>
+      <br/><i>FastAPI · React · Qdrant · Gemini · hybrid search</i>
     </td>
   </tr>
   <tr>
@@ -46,13 +46,13 @@ I like taking a problem from idea to a working product, from the database and AP
       <a href="https://goqii-transcriber-web.vercel.app/"><img src="assets/cards/goqii-transcriber.jpg" alt="Goqii Transcriber" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/Goqii-Transcriber-">Goqii Transcriber</a></b> · <a href="https://goqii-transcriber-web.vercel.app/">Live</a>
       <br/>Transcribes consultations and drafts SOAP notes and prescriptions for doctor sign-off, on a durable PostgreSQL queue.
-      <br/><sub>TypeScript · React · Node.js · PostgreSQL · AI</sub>
+      <br/><i>TypeScript · React · Node.js · PostgreSQL · AI</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://dharmabot-nwv7.onrender.com/"><img src="assets/cards/gitabot.jpg" alt="GitaBot" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/Gitabot_NYD_2026">GitaBot</a></b> · <a href="https://dharmabot-nwv7.onrender.com/">Live</a>
       <br/>Question answering over the Gita, Ramayana and Mahabharata using RAG, with the source passages shown.
-      <br/><sub>Python · Flask · FAISS · Mistral embeddings · Groq / Gemini</sub>
+      <br/><i>Python · Flask · FAISS · Mistral embeddings · Groq / Gemini</i>
     </td>
   </tr>
   <tr>
@@ -60,13 +60,13 @@ I like taking a problem from idea to a working product, from the database and AP
       <a href="https://leetcode-tracking-system-phi.vercel.app/"><img src="assets/cards/leetcode.jpg" alt="LeetCode Progress Tracker" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/LEETCODE-TRACKER">LeetCode Progress Tracker</a></b> · <a href="https://leetcode-tracking-system-phi.vercel.app/">Live</a>
       <br/>Cohort LeetCode tracker with leaderboards and recommendations; dashboard load cut from 30 s to 1.5 s.
-      <br/><sub>React · TypeScript · Express · PostgreSQL</sub>
+      <br/><i>React · TypeScript · Express · PostgreSQL</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ISHANT57/kubernetes-workload-analyzer"><img src="assets/cards/k8s-analyzer.jpg" alt="Kubernetes Workload Analyzer" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/kubernetes-workload-analyzer">Kubernetes Workload Analyzer</a></b>
       <br/>Read-only analyzer that turns Prometheus metrics into ranked findings: crash loops, OOM kills, over-provisioning.
-      <br/><sub>Go · React · Prometheus · Kubernetes</sub>
+      <br/><i>Go · React · Prometheus · Kubernetes</i>
     </td>
   </tr>
   <tr>
@@ -74,13 +74,13 @@ I like taking a problem from idea to a working product, from the database and AP
       <a href="https://sitare-github-tracking-system.onrender.com/"><img src="assets/cards/gittracker.jpg" alt="GitHub Activity Tracker" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/sitare-github-tracker">GitHub Activity Tracker</a></b> · <a href="https://sitare-github-tracking-system.onrender.com/">Live</a>
       <br/>Dashboard of student GitHub activity (commits, streaks, most improved) built on the GitHub REST API.
-      <br/><sub>React · TypeScript · GitHub API · Chart.js</sub>
+      <br/><i>React · TypeScript · GitHub API · Chart.js</i>
     </td>
     <td width="50%" valign="top">
       <img src="assets/cards/goqii-bridge.jpg" alt="GOQII Bridge" width="100%" />
       <br/><b>GOQII Bridge</b> · private repository
       <br/>Multi-tenant real-time messaging platform built solo at GoQii: tenant isolation, ClamAV scanning, scoped API keys.
-      <br/><sub>TypeScript · Express · Socket.IO · Prisma · PostgreSQL · React</sub>
+      <br/><i>TypeScript · Express · Socket.IO · Prisma · PostgreSQL · React</i>
     </td>
   </tr>
   <tr>
@@ -88,13 +88,13 @@ I like taking a problem from idea to a working product, from the database and AP
       <a href="https://zara-interpreter-ide-zbaf.onrender.com/"><img src="assets/cards/zara.jpg" alt="ZARA Interpreter" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/ZARA-Interpreter-Engine">ZARA Interpreter</a></b> · <a href="https://github.com/ISHANT57/Zara-Interpreter-IDE">Web IDE</a> · <a href="https://zara-interpreter-ide-zbaf.onrender.com/">Live</a>
       <br/>Tree-walking interpreter for a small scripting language, plus a browser IDE that runs it.
-      <br/><sub>Java · Spring Boot · React · TypeScript</sub>
+      <br/><i>Java · Spring Boot · React · TypeScript</i>
     </td>
     <td width="50%" valign="top">
       <img src="assets/cards/contest-arena.jpg" alt="Contest Arena" width="100%" />
       <br/><b>Contest Arena</b> · private repository
       <br/>Self-hosted DSA contest platform: Docker-sandboxed submissions, hidden tests and a live leaderboard.
-      <br/><sub>Go · PostgreSQL · React · Docker</sub>
+      <br/><i>Go · PostgreSQL · React · Docker</i>
     </td>
   </tr>
   <tr>
@@ -102,13 +102,13 @@ I like taking a problem from idea to a working product, from the database and AP
       <a href="https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/"><img src="assets/cards/carenexus.jpg" alt="CareNexus" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/CareNexus">CareNexus</a></b> · <a href="https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/">Live</a>
       <br/>Multi-tenant hospital and clinic platform with 707 clinics, dashboards and PostgreSQL-to-MySQL sync workers.
-      <br/><sub>React · Node.js · PostgreSQL · MySQL</sub>
+      <br/><i>React · Node.js · PostgreSQL · MySQL</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ISHANT57/agentic-rag-pdf-chatbot"><img src="assets/cards/agentic-rag.jpg" alt="Agentic RAG PDF Chatbot" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/agentic-rag-pdf-chatbot">Agentic RAG PDF Chatbot</a></b>
       <br/>Chat with any PDF using local models; hybrid search plus a re-ranker lifted recall@5 from 0.80 to 0.96.
-      <br/><sub>Python · LangGraph · Ollama · FAISS · Gradio</sub>
+      <br/><i>Python · LangGraph · Ollama · FAISS · Gradio</i>
     </td>
   </tr>
   <tr>
@@ -116,13 +116,13 @@ I like taking a problem from idea to a working product, from the database and AP
       <a href="https://campus-agent-six.vercel.app/"><img src="assets/cards/campusagent.jpg" alt="CampusAgent" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/CampusAgent">CampusAgent</a></b> · <a href="https://campus-agent-six.vercel.app/">Live</a>
       <br/>Tool-calling campus agent that uses CampusBrain, cites sources and streams its reasoning; 12/12 eval goals.
-      <br/><sub>FastAPI · React · LLM tool calling · SSE</sub>
+      <br/><i>FastAPI · React · LLM tool calling · SSE</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ISHANT57/MedAI"><img src="assets/cards/medai.jpg" alt="MedAI" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/MedAI">MedAI</a></b>
       <br/>Triage assistant that turns free-text symptoms into a SOAP note and referral decision, and checks prescriptions.
-      <br/><sub>React · Express · PostgreSQL · Gemini</sub>
+      <br/><i>React · Express · PostgreSQL · Gemini</i>
     </td>
   </tr>
   <tr>
@@ -130,13 +130,13 @@ I like taking a problem from idea to a working product, from the database and AP
       <a href="https://github.com/ISHANT57/shipyard"><img src="assets/cards/shipyard.jpg" alt="Shipyard" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/shipyard">Shipyard</a></b>
       <br/>Local-first automation: detects a repo's type and runs lint, test, security and build stages in containers.
-      <br/><sub>Go · Docker</sub>
+      <br/><i>Go · Docker</i>
     </td>
     <td width="50%" valign="top">
       <img src="assets/cards/cps.jpg" alt="CPS Mock Exam" width="100%" />
       <br/><b>CPS Mock Exam</b> · private repository
       <br/>Practice exam platform for the CPS course, with hands-on labs that run real Git and Docker commands.
-      <br/><sub>Python · JavaScript · Git · Docker</sub>
+      <br/><i>Python · JavaScript · Git · Docker</i>
     </td>
   </tr>
   <tr>
@@ -144,7 +144,7 @@ I like taking a problem from idea to a working product, from the database and AP
       <img src="assets/cards/aqi.jpg" alt="AQI Analysis Platform" width="100%" />
       <br/><b>AQI Analysis Platform</b> · private repository
       <br/>Real-time air-quality monitoring with historical trends, interactive maps and city comparison.
-      <br/><sub>Python · Flask · Pandas · Chart.js</sub>
+      <br/><i>Python · Flask · Pandas · Chart.js</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://ishant57.github.io/learning-projects/"><img src="assets/cards/learning.jpg" alt="learning-projects" width="100%" /></a>
@@ -168,19 +168,19 @@ Everything else is in my [repositories](https://github.com/ISHANT57?tab=reposito
 <table>
   <tr>
     <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,ts,js,go,java,cpp&perline=6" alt="Python, TypeScript, JavaScript, Go, Java, C++" /><br/><sub>Also: SQL</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=py,ts,js,go,java,cpp&perline=6" alt="Python, TypeScript, JavaScript, Go, Java, C++" /><br/><i>Also: SQL</i></td>
   </tr>
   <tr>
     <td><b>Web &amp; mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,graphql,tailwind,vite&perline=9" alt="React, Next.js, Node.js, Express, FastAPI, Flask, GraphQL, Tailwind CSS, Vite" /><br/><sub>Also: React Native (Expo)</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,graphql,tailwind,vite&perline=9" alt="React, Next.js, Node.js, Express, FastAPI, Flask, GraphQL, Tailwind CSS, Vite" /><br/><i>Also: React Native (Expo)</i></td>
   </tr>
   <tr>
     <td><b>Data &amp; AI</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&perline=5" alt="PostgreSQL, MySQL, MongoDB, Redis, Supabase" /><br/><sub>Also: Qdrant, FAISS, RAG with Mistral and Gemini, LangGraph, Ollama, agents, semantic search</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&perline=5" alt="PostgreSQL, MySQL, MongoDB, Redis, Supabase" /><br/><i>Also: Qdrant, FAISS, RAG with Mistral and Gemini, LangGraph, Ollama, agents, semantic search</i></td>
   </tr>
   <tr>
     <td><b>Tooling</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,prometheus,vercel&perline=7" alt="Git, GitHub, GitHub Actions, Docker, Kubernetes, Prometheus, Vercel" /><br/><sub>Also: Render, pnpm, Turborepo</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,prometheus,vercel&perline=7" alt="Git, GitHub, GitHub Actions, Docker, Kubernetes, Prometheus, Vercel" /><br/><i>Also: Render, pnpm, Turborepo</i></td>
   </tr>
 </table>
 
