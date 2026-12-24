@@ -37,6 +37,13 @@ I like taking a problem from idea to a working product, from the database and AP
       <br/><sub>TypeScript · Expo · Next.js · Supabase</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <b>GOQII Bridge</b> · private repository
+      <br/>Multi-tenant real-time messaging platform I built solo during my GoQii internship: 65 merged pull requests, 41 database migrations and 83 test files. Tenant isolation is enforced in one Prisma client extension, with a test that fails the build if a tenant-owned model is not registered. Attachments are scanned with ClamAV and rejected if the scanner is down. It also has scoped, hashed API keys with rotation and kill switches, refresh-token rotation with reuse detection, and a PostgreSQL job queue.
+      <br/><sub>TypeScript · Express · Socket.IO · Prisma · PostgreSQL · React</sub>
+    </td>
+  </tr>
 </table>
 
 ## Applied AI
