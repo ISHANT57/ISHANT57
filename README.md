@@ -35,10 +35,10 @@ I like taking a problem from idea to a working product, from the database and AP
       <br/><sub>TypeScript · Expo · Next.js · Supabase</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/cards/goqii-bridge.jpg" alt="GOQII Bridge" width="100%" />
-      <br/><b>GOQII Bridge</b> · private repository
-      <br/>Multi-tenant real-time messaging platform I built solo during my GoQii internship (65 merged PRs, 83 test files). Tenant isolation in one Prisma extension with a build-failing coverage test, fail-closed ClamAV scanning, and scoped, rotatable API keys.
-      <br/><sub>TypeScript · Express · Socket.IO · Prisma · PostgreSQL · React</sub>
+      <a href="https://campus-brain-inky.vercel.app/sitare"><img src="assets/cards/campusbrain.jpg" alt="CampusBrain" width="100%" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/CampusBrain">CampusBrain</a></b> · <a href="https://campus-brain-inky.vercel.app/sitare">Live</a>
+      <br/>Multi-tenant RAG platform: an institution uploads its documents and gets cited answers. Each organisation has its own Qdrant collection, with hybrid search and a re-ranker.
+      <br/><sub>FastAPI · React · Qdrant · Gemini · hybrid search</sub>
     </td>
   </tr>
   <tr>
@@ -49,34 +49,6 @@ I like taking a problem from idea to a working product, from the database and AP
       <br/><sub>TypeScript · React · Node.js · PostgreSQL · AI</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/"><img src="assets/cards/carenexus.jpg" alt="CareNexus" width="100%" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/CareNexus">CareNexus</a></b> · <a href="https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/">Live</a>
-      <br/>Multi-tenant platform for hospitals and clinics with a tenant, area and clinic hierarchy (707 clinics), dashboards, PostgreSQL-to-MySQL sync workers and a nightly rule-based patient risk score.
-      <br/><sub>React · Node.js · PostgreSQL · MySQL</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ISHANT57/agentic-rag-pdf-chatbot"><img src="assets/cards/agentic-rag.jpg" alt="Agentic RAG PDF Chatbot" width="100%" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/agentic-rag-pdf-chatbot">Agentic RAG PDF Chatbot</a></b>
-      <br/>Chat with any PDF and get cited answers using local models on a free Colab T4. Benchmarked: hybrid search plus a re-ranker lifted evidence recall@5 from 0.80 to 0.96 (0.95 correctness, 36 questions). The agent mode only matched it, at about 4x the latency.
-      <br/><sub>Python · LangGraph · Ollama · FAISS · Gradio</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://campus-brain-inky.vercel.app/sitare"><img src="assets/cards/campusbrain.jpg" alt="CampusBrain" width="100%" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/CampusBrain">CampusBrain</a></b> · <a href="https://campus-brain-inky.vercel.app/sitare">Live</a>
-      <br/>Multi-tenant RAG platform: an institution uploads its documents and gets cited answers. Each organisation has its own Qdrant collection, with hybrid search and a re-ranker.
-      <br/><sub>FastAPI · React · Qdrant · Gemini · hybrid search</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://campus-agent-six.vercel.app/"><img src="assets/cards/campusagent.jpg" alt="CampusAgent" width="100%" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/CampusAgent">CampusAgent</a></b> · <a href="https://campus-agent-six.vercel.app/">Live</a>
-      <br/>Tool-calling agent for campus questions. It picks its tools, uses CampusBrain as its knowledge service, cites sources and streams its reasoning live. It chose the right first tool in 12 of 12 evaluation goals I wrote.
-      <br/><sub>FastAPI · React · LLM tool calling · SSE</sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/ISHANT57/Gitabot_NYD_2026"><img src="assets/cards/gitabot.jpg" alt="GitaBot" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/Gitabot_NYD_2026">GitaBot</a></b>
       <br/>Question answering over the Bhagavad Gita, Ramayana and Mahabharata, using semantic search and retrieval-augmented generation. Shows the matching source passages next to each answer.
@@ -85,24 +57,10 @@ I like taking a problem from idea to a working product, from the database and AP
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ISHANT57/MedAI"><img src="assets/cards/medai.jpg" alt="MedAI" width="100%" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/MedAI">MedAI</a></b>
-      <br/>Triage assistant that turns free-text symptoms into a SOAP note and a referral decision, and checks prescriptions for safety issues.
-      <br/><sub>React · Express · PostgreSQL · Gemini</sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://leetcode-tracking-system-phi.vercel.app/"><img src="assets/cards/leetcode.jpg" alt="LeetCode Progress Tracker" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/LEETCODE-TRACKER">LeetCode Progress Tracker</a></b> · <a href="https://leetcode-tracking-system-phi.vercel.app/">Live</a>
       <br/>Tracks a student cohort's LeetCode practice with a daily sync, leaderboards, topic scores and problem recommendations. Dashboard load dropped from about 30 s to 1.5 s after replacing N+1 queries with bulk fetches.
       <br/><sub>React · TypeScript · Express · PostgreSQL</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://sitare-github-tracking-system.onrender.com/"><img src="assets/cards/gittracker.jpg" alt="GitHub Activity Tracker" width="100%" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/sitare-github-tracker">GitHub Activity Tracker</a></b> · <a href="https://sitare-github-tracking-system.onrender.com/">Live</a>
-      <br/>Dashboard of student GitHub activity (commits, streaks, most improved) built on the GitHub REST API, with a scheduled sync.
-      <br/><sub>React · TypeScript · GitHub API · Chart.js</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ISHANT57/kubernetes-workload-analyzer"><img src="assets/cards/k8s-analyzer.jpg" alt="Kubernetes Workload Analyzer" width="100%" /></a>
@@ -113,24 +71,66 @@ I like taking a problem from idea to a working product, from the database and AP
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ISHANT57/shipyard"><img src="assets/cards/shipyard.jpg" alt="Shipyard" width="100%" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/shipyard">Shipyard</a></b>
-      <br/>Local-first automation platform. It detects a repository's project type and runs lint, test, security and build stages in isolated containers, then reports whether it passed and why.
-      <br/><sub>Go · Docker</sub>
+      <a href="https://sitare-github-tracking-system.onrender.com/"><img src="assets/cards/gittracker.jpg" alt="GitHub Activity Tracker" width="100%" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/sitare-github-tracker">GitHub Activity Tracker</a></b> · <a href="https://sitare-github-tracking-system.onrender.com/">Live</a>
+      <br/>Dashboard of student GitHub activity (commits, streaks, most improved) built on the GitHub REST API, with a scheduled sync.
+      <br/><sub>React · TypeScript · GitHub API · Chart.js</sub>
     </td>
+    <td width="50%" valign="top">
+      <img src="assets/cards/goqii-bridge.jpg" alt="GOQII Bridge" width="100%" />
+      <br/><b>GOQII Bridge</b> · private repository
+      <br/>Multi-tenant real-time messaging platform I built solo during my GoQii internship (65 merged PRs, 83 test files). Tenant isolation in one Prisma extension with a build-failing coverage test, fail-closed ClamAV scanning, and scoped, rotatable API keys.
+      <br/><sub>TypeScript · Express · Socket.IO · Prisma · PostgreSQL · React</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://zara-interpreter-ide-zbaf.onrender.com/"><img src="assets/cards/zara.jpg" alt="ZARA Interpreter" width="100%" /></a>
       <br/><b><a href="https://github.com/ISHANT57/ZARA-Interpreter-Engine">ZARA Interpreter</a></b> · <a href="https://github.com/ISHANT57/Zara-Interpreter-IDE">Web IDE</a> · <a href="https://zara-interpreter-ide-zbaf.onrender.com/">Live</a>
       <br/>Tree-walking interpreter for ZARA, a small scripting language (tokenizer, recursive-descent parser, AST), plus a browser IDE that runs it.
       <br/><sub>Java · Spring Boot · React · TypeScript</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="assets/cards/contest-arena.jpg" alt="Contest Arena" width="100%" />
       <br/><b>Contest Arena</b> · private repository
       <br/>Self-hosted DSA contest platform in the style of Codeforces. Submissions run in isolated Docker sandboxes against hidden tests, with a live leaderboard and 42 graph problems.
       <br/><sub>Go · PostgreSQL · React · Docker</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/"><img src="assets/cards/carenexus.jpg" alt="CareNexus" width="100%" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/CareNexus">CareNexus</a></b> · <a href="https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/">Live</a>
+      <br/>Multi-tenant platform for hospitals and clinics with a tenant, area and clinic hierarchy (707 clinics), dashboards, PostgreSQL-to-MySQL sync workers and a nightly rule-based patient risk score.
+      <br/><sub>React · Node.js · PostgreSQL · MySQL</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ISHANT57/agentic-rag-pdf-chatbot"><img src="assets/cards/agentic-rag.jpg" alt="Agentic RAG PDF Chatbot" width="100%" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/agentic-rag-pdf-chatbot">Agentic RAG PDF Chatbot</a></b>
+      <br/>Chat with any PDF and get cited answers using local models on a free Colab T4. Benchmarked: hybrid search plus a re-ranker lifted evidence recall@5 from 0.80 to 0.96 (0.95 correctness, 36 questions). The agent mode only matched it, at about 4x the latency.
+      <br/><sub>Python · LangGraph · Ollama · FAISS · Gradio</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://campus-agent-six.vercel.app/"><img src="assets/cards/campusagent.jpg" alt="CampusAgent" width="100%" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/CampusAgent">CampusAgent</a></b> · <a href="https://campus-agent-six.vercel.app/">Live</a>
+      <br/>Tool-calling agent for campus questions. It picks its tools, uses CampusBrain as its knowledge service, cites sources and streams its reasoning live. It chose the right first tool in 12 of 12 evaluation goals I wrote.
+      <br/><sub>FastAPI · React · LLM tool calling · SSE</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ISHANT57/MedAI"><img src="assets/cards/medai.jpg" alt="MedAI" width="100%" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/MedAI">MedAI</a></b>
+      <br/>Triage assistant that turns free-text symptoms into a SOAP note and a referral decision, and checks prescriptions for safety issues.
+      <br/><sub>React · Express · PostgreSQL · Gemini</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ISHANT57/shipyard"><img src="assets/cards/shipyard.jpg" alt="Shipyard" width="100%" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/shipyard">Shipyard</a></b>
+      <br/>Local-first automation platform. It detects a repository's project type and runs lint, test, security and build stages in isolated containers, then reports whether it passed and why.
+      <br/><sub>Go · Docker</sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/cards/cps.jpg" alt="CPS Mock Exam" width="100%" />
