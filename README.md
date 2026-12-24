@@ -190,18 +190,38 @@ Everything else is in my [repositories](https://github.com/ISHANT57?tab=reposito
   </tr>
 </table>
 
-## Activity
+## 📊 GitHub Analytics
 
 <div align="center">
+
+<table>
+  <tr>
+    <td valign="middle">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=ISHANT57&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=ffffff&ring_color=a855f7" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ISHANT57&show_icons=true&hide_border=true&bg_color=ffffff&title_color=7c3aed&icon_color=7c3aed&text_color=1f2328&ring_color=7c3aed" alt="GitHub stats" width="420" />
+</picture>
+    </td>
+    <td valign="middle">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ISHANT57&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=a855f7&text_color=ffffff" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ISHANT57&layout=compact&hide_border=true&langs_count=8&bg_color=ffffff&title_color=7c3aed&text_color=1f2328" alt="Most used languages" width="340" />
+</picture>
+    </td>
+  </tr>
+</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ISHANT57&hide_border=true&background=0d1117&stroke=c9d1d9&ring=a855f7&fire=a855f7&currStreakNum=c084fc&sideNums=60a5fa&currStreakLabel=a855f7&sideLabels=60a5fa&dates=2dd4bf" />
+  <img src="https://streak-stats.demolab.com/?user=ISHANT57&hide_border=true&background=ffffff&stroke=57606a&ring=7c3aed&fire=7c3aed&currStreakNum=7c3aed&sideNums=2563eb&currStreakLabel=7c3aed&sideLabels=2563eb&dates=0f766e" alt="GitHub streak" width="720" />
+</picture>
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ISHANT57&theme=tokyonight" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ISHANT57&theme=default" alt="GitHub activity summary" width="700" />
 </picture>
-
-<br/><br/>
-
-<a href="https://github-stats-extended.vercel.app/api?username=ISHANT57&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=tokyonight"><img src="https://github-stats-extended.vercel.app/api?username=ISHANT57&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=tokyonight" alt="GitHub Stats" /></a>
 
 <br/><br/>
 
