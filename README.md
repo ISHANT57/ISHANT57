@@ -19,9 +19,9 @@
 
 I like taking a problem from idea to a working product, from the database and API to the interface people actually use. Most of my work sits in three areas: applied AI (retrieval-augmented generation and agents), software that keeps working without a network, and tools that make a daily job easier.
 
-- **Now:** Software Developer Intern at [GoQii](https://goqii.com/in-en) (since June 2026), building a multi-tenant real-time messaging platform, clinical consultation transcription (SOAP notes and prescriptions) and a hospital patient platform.
-- **Studying:** Computer Science at Sitare University (with SRMU), Lucknow, on a full scholarship. Graduating May 2027.
-- **Problem solving:** 365 solved on LeetCode and 125 on GeeksforGeeks.
+- **Now:** Software Developer Intern at [GoQii](https://goqii.com/in-en) (since June 2026). So far: a hospital and clinic platform, clinical consultation transcription, a multi-tenant messaging platform and a Kubernetes workload analyzer.
+- **Studying:** Computer Science at Sitare University (with SRMU), Lucknow, on a full scholarship. Batch of 2028.
+- **Problem solving:** 382 solved on LeetCode (183 medium, 20 hard) and 125 on GeeksforGeeks.
 - **Interested in:** RAG and agent systems, offline-first apps, and developer tooling.
 
 ## Projects
@@ -49,8 +49,8 @@ I like taking a problem from idea to a working product, from the database and AP
       <br/><sub>TypeScript · React · Node.js · PostgreSQL · AI</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ISHANT57/Gitabot_NYD_2026"><img src="assets/cards/gitabot.jpg" alt="GitaBot" width="100%" /></a>
-      <br/><b><a href="https://github.com/ISHANT57/Gitabot_NYD_2026">GitaBot</a></b>
+      <a href="https://dharmabot-nwv7.onrender.com/"><img src="assets/cards/gitabot.jpg" alt="GitaBot" width="100%" /></a>
+      <br/><b><a href="https://github.com/ISHANT57/Gitabot_NYD_2026">GitaBot</a></b> · <a href="https://dharmabot-nwv7.onrender.com/">Live</a>
       <br/>Question answering over the Gita, Ramayana and Mahabharata using RAG, with the source passages shown.
       <br/><sub>Python · Flask · FAISS · Mistral embeddings · Groq / Gemini</sub>
     </td>
