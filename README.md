@@ -154,6 +154,11 @@ I like taking a problem from idea to a working product, from the database and AP
   </tr>
 </table>
 
+## Open source
+
+- [**HackRadar**](https://github.com/ZainabTravadi/HackRadar): finds hackathons from across the web. I fixed team matching so that interests match hackathon themes by whole words; before, "Retail" counted as AI because it contains "ai" ([#334](https://github.com/ZainabTravadi/HackRadar/pull/334), merged).
+- [**GitBuddy**](https://github.com/Sandipxg/GitBuddy): analyses GitHub profiles and finds good first issues. I fixed the leaderboard so that failed requests, including other people's, no longer use up a user's daily rank checks ([#169](https://github.com/Sandipxg/GitBuddy/pull/169), merged).
+
 ## Learning and practice
 
 - [**eurosat-label-efficiency**](https://github.com/ISHANT57/eurosat-label-efficiency): land-use classification of EuroSAT satellite images with few labels, comparing a CNN trained from scratch, a pretrained CNN and a ViT.
